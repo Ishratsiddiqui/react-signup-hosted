@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react-signup-hosted/static/css/main.da4bf760.css",
+    "main.js": "/react-signup-hosted/static/js/main.83b3ec51.js",
+    "static/js/453.9799b89c.chunk.js": "/react-signup-hosted/static/js/453.9799b89c.chunk.js",
+    "index.html": "/react-signup-hosted/index.html",
+    "main.da4bf760.css.map": "/react-signup-hosted/static/css/main.da4bf760.css.map",
+    "main.83b3ec51.js.map": "/react-signup-hosted/static/js/main.83b3ec51.js.map",
+    "453.9799b89c.chunk.js.map": "/react-signup-hosted/static/js/453.9799b89c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.da4bf760.css",
+    "static/js/main.83b3ec51.js"
+  ]
+}
